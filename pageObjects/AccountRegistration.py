@@ -8,7 +8,7 @@ class AccountRegistrationPage:
     txt_email = "email"
     txt_telephone = "telephone"
     txt_password_name = "password"
-    txt_confirm_password = "confirm"p
+    txt_confirm_password = "confirm"
     chk_policy_name = "agree"
 
     btn_cont_xpath = "(//input[@value='Continue'])[1]"
