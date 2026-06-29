@@ -1,0 +1,30 @@
+from selenium.webdriver.common.by import By
+
+class LoginPage:
+    txt_email_xpath =  "//input[@name='email']"
+    txt_password_xpath = "//input[@name='password']"
+    btn_login_xpath ="//input[@value='Login']"
+    msg_myaccount_xpath = "//h2[normalize-space()='My Account']"
+
+    def __init__(self, driver):
+        self.driver = driver
+
+
+
+    def setEmail(self, email):
+        self.driver.find_element(By.XPATH, LoginPage.txt_email_xpath).send_keys(email)
+
+    def setPassword(self, password):
+        self.driver.find_element(By.XPATH, LoginPage.txt_password_xpath).send_keys(password)
+
+    def clickLogin(self):
+        self.driver.find_element(By.XPATH, LoginPage.btn_login_xpath).click()
+
+    def isMyAccountPageExists(self):
+        try:
+            return self.driver.find_element(
+                By.XPATH,
+                LoginPage.msg_myaccount_xpath
+            ).is_displayed()
+        except Exception:
+            return False
