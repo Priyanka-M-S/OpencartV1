@@ -548,3 +548,35 @@
 06/25/2026 02:51:04 PM: INFO: Driver [C:\Users\Priyanka M S\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
 06/25/2026 02:51:05 PM: INFO: *****starting test_002_login*****
 06/25/2026 02:51:09 PM: INFO: *****End of test 002_login*****
+06/29/2026 04:04:34 PM: INFO: Logger initialized
+06/29/2026 04:04:34 PM: INFO: Logger initialized
+06/29/2026 05:34:57 PM: INFO: Logger initialized
+06/29/2026 05:34:58 PM: INFO: ====== WebDriver manager ======
+06/29/2026 05:35:00 PM: INFO: Get LATEST chromedriver version for google-chrome
+06/29/2026 05:35:01 PM: INFO: Get LATEST chromedriver version for google-chrome
+06/29/2026 05:35:02 PM: INFO: WebDriver version 149.0.7827.155 selected
+06/29/2026 05:35:02 PM: INFO: Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win64/chromedriver-win64.zip
+06/29/2026 05:35:02 PM: INFO: About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/win64/chromedriver-win64.zip
+06/29/2026 05:35:03 PM: INFO: Driver downloading response is 200
+06/29/2026 05:35:06 PM: INFO: Driver has been saved in cache [C:\Users\Priyanka M S\.wdm\drivers\chromedriver\win64\149.0.7827.155]
+06/29/2026 05:35:08 PM: INFO: *****test_001_AccountRegistration Started ****
+06/29/2026 05:35:09 PM: INFO: Launching Application
+06/29/2026 05:35:10 PM: INFO: clicking on MyAccount-->register
+06/29/2026 05:35:11 PM: INFO: Providing customer details for registration
+06/29/2026 05:35:13 PM: INFO: Account Registration is passed
+06/29/2026 05:35:13 PM: INFO: *****test_001_Account Registration finished ****
+06/29/2026 06:35:22 PM: INFO: Logger initialized
+06/29/2026 06:35:22 PM: INFO: Logger initialized
+06/29/2026 06:35:22 PM: INFO: Logger initialized
+06/29/2026 06:35:22 PM: INFO: ====== WebDriver manager ======
+06/29/2026 06:35:23 PM: INFO: Driver [C:\Users\Priyanka M S\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+06/29/2026 06:35:23 PM: INFO: *****test_001_AccountRegistration Started ****
+06/29/2026 06:35:25 PM: INFO: Launching Application
+06/29/2026 06:35:25 PM: INFO: clicking on MyAccount-->register
+06/29/2026 06:35:26 PM: INFO: Providing customer details for registration
+06/29/2026 06:35:28 PM: INFO: Account Registration is passed
+06/29/2026 06:35:28 PM: INFO: *****test_001_Account Registration finished ****
+06/29/2026 06:35:31 PM: INFO: ====== WebDriver manager ======
+06/29/2026 06:35:31 PM: INFO: Driver [C:\Users\Priyanka M S\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version
+06/29/2026 06:35:32 PM: INFO: *****starting test_002_login*****
+06/29/2026 06:35:35 PM: INFO: *****End of test 002_login*****
